@@ -1,0 +1,108 @@
+Win Linux Gaming — Freeware License
+Copyright (c) 2026 Ahmed Elmhor. All rights reserved.
+
+Win Linux Gaming ("the Software") is free software in the sense of free of
+charge: you may download it and use it at no cost. It is NOT open source.
+The source code is owned by Ahmed Elmhor and all rights not expressly granted
+below are reserved.
+
+1. WHAT YOU MAY DO
+   a. Download, install and use the Software free of charge, on any number of
+      computers, for personal or non-commercial purposes.
+   b. Share exact, unmodified copies of the official release files (for
+      example, the .deb package) with others, free of charge, as long as this
+      license is included with them.
+
+2. WHAT YOU MAY NOT DO
+   Without prior written permission from the copyright holder, you may not:
+   a. Modify, adapt, translate, or create derivative works of the Software or
+      its source code.
+   b. Copy any part of the source code into another project.
+   c. Sell, rent, lease, sublicense, or otherwise distribute the Software for
+      money or any other compensation, or bundle it with a paid product.
+   d. Distribute modified versions of the Software.
+   e. Remove or change the name "Win Linux Gaming", the logo, the copyright
+      notice, or this license.
+
+3. SOURCE CODE VISIBILITY
+   The source code may be published publicly (for example, on GitHub) for
+   transparency, so users can see what the Software does on their computer.
+   Being able to read the source code does not give you any right to copy,
+   modify, or reuse it beyond what section 1 allows.
+
+4. THIRD-PARTY COMPONENTS
+   The Software downloads and uses separate third-party tools such as Wine,
+   Proton / GE-Proton, winetricks, cnc-ddraw, SDL_GameControllerDB and
+   protonfixes / umu-database. These are not part of the Software, are not
+   owned by the copyright holder, and remain under their own licenses.
+   Games and programs you run with the Software are not included with it;
+   you are responsible for having the right to use them.
+
+5. NO WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+
+6. LIMITATION OF LIABILITY
+   IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR
+   OTHER LIABILITY, INCLUDING LOSS OF DATA OR DAMAGE TO HARDWARE, ARISING FROM,
+   OUT OF OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.
+
+7. TERMINATION
+   This license ends automatically if you break any of its terms. You must then
+   stop using the Software and delete all copies.
+
+To ask for permission for anything not allowed above, contact:
+Ahmed Elmhor — ahmedelmhor21@gmail.com
+
+-------------------------------------------------------------------------------
+
+Win Linux Gaming — رخصة برنامج مجاني
+حقوق النشر (c) 2026 أحمد المهر (Ahmed Elmhor). كل الحقوق محفوظة.
+
+برنامج Win Linux Gaming («البرنامج») مجاني: تقدر تنزّله وتستخدمه ببلاش.
+لكنه مش مفتوح المصدر. الكود ملك أحمد المهر، وأي حق مش مذكور صراحة تحت
+محفوظ لصاحبه.
+
+1. المسموح بيه
+   أ. تنزّل البرنامج وتسطّبه وتستخدمه ببلاش، على أي عدد من الأجهزة، للاستخدام
+      الشخصي أو غير التجاري.
+   ب. تدّي نسخ من ملفات الإصدار الرسمية (زي ملف .deb) لغيرك ببلاش، بشرط إنها
+      تكون زي ما هي من غير أي تعديل، والرخصة دي معاها.
+
+2. الممنوع
+   من غير إذن مكتوب من صاحب الحقوق، ممنوع:
+   أ. تعدّل في البرنامج أو الكود، أو تعمل منه نسخة معدّلة أو برنامج مبني عليه.
+   ب. تنسخ أي جزء من الكود في مشروع تاني.
+   ج. تبيع البرنامج أو تأجّره أو توزّعه مقابل فلوس أو أي مقابل، أو تحطه مع
+      منتج بفلوس.
+   د. توزّع نسخ معدّلة من البرنامج.
+   هـ. تشيل أو تغيّر اسم «Win Linux Gaming» أو اللوجو أو حقوق النشر أو الرخصة دي.
+
+3. ظهور الكود
+   الكود ممكن يكون منشور للعامة (زي على GitHub) للشفافية، عشان المستخدمين يشوفوا
+   البرنامج بيعمل إيه على أجهزتهم. وإنك تقدر تقرا الكود مايدّيكش أي حق تنسخه
+   أو تعدّل فيه أو تستخدمه في حاجة تانية غير المسموح بيه في البند 1.
+
+4. البرامج التانية اللي البرنامج بيستخدمها
+   البرنامج بيحمّل ويستخدم أدوات منفصلة من جهات تانية، زي Wine وProton / GE-Proton
+   وwinetricks وcnc-ddraw وSDL_GameControllerDB وprotonfixes / umu-database.
+   الأدوات دي مش جزء من البرنامج ومش ملك صاحبه، وكل واحدة ليها رخصتها الخاصة.
+   والألعاب والبرامج اللي بتشغّلها بيه مش جاية معاه، وانت المسؤول إن يكون من
+   حقك تستخدمها.
+
+5. من غير ضمان
+   البرنامج متاح «زي ما هو»، من غير أي ضمان من أي نوع.
+
+6. حدود المسؤولية
+   صاحب الحقوق مش مسؤول عن أي ضرر أو خسارة، ومنها ضياع البيانات أو أي ضرر للجهاز،
+   ناتج عن البرنامج أو استخدامه.
+
+7. انتهاء الرخصة
+   الرخصة دي بتنتهي لوحدها لو خالفت أي شرط فيها، ووقتها لازم توقف استخدام
+   البرنامج وتمسح كل النسخ اللي عندك.
+
+النص العربي ده ترجمة للتوضيح، ولو فيه أي اختلاف، النص الإنجليزي هو اللي يُعتمد.
+
+لأي إذن مش مذكور فوق، تواصل مع:
+أحمد المهر — ahmedelmhor21@gmail.com
